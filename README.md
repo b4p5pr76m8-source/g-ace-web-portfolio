@@ -1,6 +1,6 @@
 # G-ACEのWebサイト
 
-中央大学の学生団体「G-ACE」のWebサイトを作りました。
+中央大学国際経営学部の公認学生団体「G-ACE」のWebサイトを作りました。
 団体やイベントを紹介するページと、幹部が文章・写真を更新するための管理画面があります。
 
 [サイトを見る](https://g-ace.xyz/) ／ [体操サークルで作ったシステム](https://github.com/b4p5pr76m8-source/circle-bot-portfolio)
